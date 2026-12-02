@@ -1,50 +1,54 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Contact Us | GiftCardZoneEU</title>
-  <meta name="description" content="Have questions about our travel guides or partnership inquiries? Get in touch with the GiftCardZoneEU team." />
-  <link rel="canonical" href="https://giftcardzoneeu.com/contact/" />
-  <meta name="robots" content="index,follow" />
-  <meta property="og:title" content="Contact Us | GiftCardZoneEU" />
-  <meta property="og:description" content="Questions about our city hotel guides or partnership ideas? Get in touch." />
-  <meta property="og:url" content="https://giftcardzoneeu.com/contact/" />
-  <meta property="og:image" content="https://giftcardzoneeu.com" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <link rel="icon" href="/assets/gz-logo.png" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact GiftCardZoneEU | Travel Guide Corrections and Inquiries</title>
+  <meta name="description" content="Email GiftCardZoneEU about a travel guide, report a fare or station correction, or ask a privacy or partnership question.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://giftcardzoneeu.com/contact/">
+  <link rel="icon" href="/assets/gz-logo.png">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://giftcardzoneeu.com/contact/">
+  <meta property="og:title" content="Contact GiftCardZoneEU | Travel Guide Corrections and Inquiries">
+  <meta property="og:description" content="Email GiftCardZoneEU about a travel guide, report a fare or station correction, or ask a privacy or partnership question.">
+  <meta property="og:image" content="https://giftcardzoneeu.com/assets/gz-logo.png">
+  <meta property="og:image:alt" content="GiftCardZoneEU logo">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Contact GiftCardZoneEU | Travel Guide Corrections and Inquiries">
+  <meta name="twitter:description" content="Email GiftCardZoneEU about a travel guide, report a fare or station correction, or ask a privacy or partnership question.">
+  <meta name="twitter:image" content="https://giftcardzoneeu.com/assets/gz-logo.png">
 
   <style>
     * { box-sizing: border-box; }
+
     body {
       margin: 0;
       background: #f4f6fb;
       color: #111827;
-      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
       line-height: 1.6;
     }
+
     a { color: #1455ff; text-decoration: none; }
     a:hover { text-decoration: underline; }
+
     header, footer {
-      background: #ffffff;
+      background: #fff;
       border-bottom: 1px solid #e5e7eb;
     }
+
     footer {
       border-top: 1px solid #e5e7eb;
       border-bottom: 0;
       margin-top: 48px;
     }
-    .wrap {
-      max-width: 980px;
-      margin: auto;
-      padding: 18px;
-    }
-    .nav {
-      display: flex;
-      gap: 18px;
-      align-items: center;
-      flex-wrap: wrap;
-    }
+
+    .wrap { max-width: 980px; margin: auto; padding: 18px; }
+    .nav { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+
     .logo {
       display: flex;
       align-items: center;
@@ -54,11 +58,9 @@
       color: #111827;
       text-decoration: none !important;
     }
-    .logo img {
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
-    }
+
+    .logo img { width: 36px; height: 36px; border-radius: 10px; }
+
     .nav-links {
       margin-left: auto;
       display: flex;
@@ -68,61 +70,33 @@
       font-weight: 600;
       font-size: 0.95rem;
     }
+
     .cta {
       background: #1455ff;
-      color: #ffffff !important;
+      color: #fff !important;
       padding: 9px 16px;
       border-radius: 999px;
       font-weight: 700;
       text-decoration: none !important;
     }
+
     main { padding: 36px 18px; max-width: 980px; margin: auto; }
     h1 { margin: 0 0 8px; font-size: 2rem; letter-spacing: -0.5px; }
     .lead { color: #4b5563; margin: 0 0 24px; }
-    form {
-      background: #ffffff;
-      border: 1px solid #e5e7eb;
-      border-radius: 22px;
-      padding: 28px;
-      max-width: 640px;
-      box-shadow: 0 16px 38px rgba(17, 24, 39, 0.06);
-    }
-    label {
-      display: block;
-      font-weight: 700;
-      margin-top: 14px;
-      margin-bottom: 6px;
-      font-size: 0.95rem;
-    }
-    label:first-of-type { margin-top: 0; }
-    input, textarea {
-      width: 100%;
-      padding: 12px 14px;
-      border: 1px solid #d1d5db;
-      border-radius: 12px;
-      font: inherit;
-    }
-    input:focus, textarea:focus {
-      outline: 2px solid #1455ff;
-      border-color: transparent;
-    }
-    button {
-      margin-top: 18px;
+
+    .email-button {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 10px;
       background: #1455ff;
-      color: #ffffff;
-      border: 0;
-      border-radius: 999px;
-      padding: 12px 24px;
+      color: white;
       font-weight: 700;
-      font-size: 1rem;
-      cursor: pointer;
+      text-decoration: none;
     }
-    button:hover { background: #0f44d4; }
-    .email-box {
-      margin-top: 22px;
-      color: #374151;
-      font-size: 0.98rem;
-    }
+
+    .email-button:hover, .email-button:focus-visible { background: #0f44d4; }
+    .email-box { margin-top: 22px; color: #374151; font-size: 0.98rem; }
+
     .foot {
       display: flex;
       gap: 16px;
@@ -132,6 +106,7 @@
       color: #6b7280;
       font-size: 0.92rem;
     }
+
     ul.inline {
       display: flex;
       gap: 16px;
@@ -146,9 +121,10 @@
   <header>
     <div class="wrap nav">
       <a class="logo" href="/">
-        <img src="/assets/gz-logo.png" alt="GiftCardZoneEU Logo" />
+        <img src="/assets/gz-logo.png" alt="GiftCardZoneEU Logo">
         <span>GiftCardZoneEU</span>
       </a>
+
       <div class="nav-links">
         <a href="/travel/">Travel Guides</a>
         <a href="/about/">About</a>
@@ -160,24 +136,24 @@
 
   <main>
     <h1>Contact Us</h1>
-    <p class="lead">Have a question about our travel guides, feedback on a destination, or a partnership inquiry? Send us a message below.</p>
 
-    <form name="contact" method="post" data-netlify="true">
-      <input type="hidden" name="form-name" value="contact" />
-      <label for="name">Your name</label>
-      <input id="name" name="name" type="text" required />
+    <p class="lead">
+      For a guide correction, include the page link, the detail that changed and,
+      if available, the operator’s updated information. You can also email us
+      about privacy or partnerships.
+    </p>
 
-      <label for="email">Email address</label>
-      <input id="email" name="email" type="email" required />
-
-      <label for="message">Message</label>
-      <textarea id="message" name="message" rows="5" required></textarea>
-
-      <button type="submit">Send Message</button>
-    </form>
+    <a class="email-button" href="mailto:partners@giftcardzoneeu.com">Email GiftCardZoneEU</a>
 
     <p class="email-box">
-      Prefer direct email? Reach us at: <strong><a href="mailto:hello@giftcardzoneeu.com">hello@giftcardzoneeu.com</a></strong>
+      You can also copy this address into your email app:
+      <strong>partners@giftcardzoneeu.com</strong>.
+    </p>
+
+    <p>
+      For ticket changes, refunds or reservation details, contact the provider on
+      your booking confirmation. Please keep booking references and payment
+      details out of your message to us.
     </p>
   </main>
 
@@ -190,11 +166,14 @@
         <li><a href="/privacy-policy/">Privacy Policy</a></li>
         <li><a href="/terms/">Terms of Service</a></li>
         <li><a href="/affiliate-disclosure/">Affiliate Disclosure</a></li>
+        <li><a href="/sitemap.xml">Sitemap</a></li>
       </ul>
       <small>© <span id="y"></span> GiftCardZoneEU</small>
     </div>
   </footer>
 
-  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
