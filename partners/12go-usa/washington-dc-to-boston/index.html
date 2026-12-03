@@ -16,17 +16,26 @@
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="GiftCardZoneEU">
   <meta property="og:title" content="Washington, DC to Boston by Train or Bus">
-  <meta property="og:description" content="Compare the trip from Union Station and find the Boston stop closest to your plans.">
+  <meta property="og:description" content="Compare Amtrak and bus fares from Washington Union Station and choose the Boston arrival stop closest to your plans.">
   <meta property="og:url" content="https://giftcardzoneeu.com/partners/12go-usa/washington-dc-to-boston/">
-  <meta property="og:image" content="https://giftcardzoneeu.com/assets/gz-logo-180.png">
-  <meta property="og:image:alt" content="GiftCardZoneEU logo">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://giftcardzoneeu.com/assets/partners/12go/washington-dc-to-boston.webp">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="Illustration of the New England shoreline viewed from a passenger train">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Washington, DC to Boston by Train or Bus">
+  <meta name="twitter:description" content="Compare fares and travel times from Washington, DC, then choose between Boston Back Bay and South Station.">
+  <meta name="twitter:image" content="https://giftcardzoneeu.com/assets/partners/12go/washington-dc-to-boston.webp">
+  <meta name="twitter:image:alt" content="Illustration of the New England shoreline viewed from a passenger train">
 
   <style>
     :root {
       --navy: #071d38;
       --orange: #ff922d;
       --line: #dbe4ed;
+      --text: #213248;
       --bar-height: 100px;
     }
 
@@ -41,7 +50,7 @@
     body {
       margin: 0;
       padding-bottom: var(--bar-height);
-      color: #213248;
+      color: var(--text);
       background: #f3f6fa;
       font: 16px/1.65 Arial, Helvetica, sans-serif;
     }
@@ -51,52 +60,9 @@
       margin-inline: auto;
     }
 
-    header,
-    footer,
-    .sticky,
-    .hero {
-      background: var(--navy);
-      color: white;
-    }
-
-    header,
-    footer {
-      padding: 16px 0;
-    }
-
-    .row,
-    .actions,
-    .brand,
-    .nav {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    .row {
-      justify-content: space-between;
-    }
-
     a {
       color: #125ba6;
       text-underline-offset: 3px;
-    }
-
-    header a,
-    footer a,
-    .hero a {
-      color: white;
-    }
-
-    .brand {
-      font-size: 22px;
-      font-weight: bold;
-      text-decoration: none;
-    }
-
-    .brand img {
-      border-radius: 9px;
     }
 
     :focus-visible {
@@ -117,23 +83,79 @@
       top: 0;
     }
 
+    .site-header,
+    footer,
+    .sticky,
+    .hero {
+      background: var(--navy);
+      color: white;
+    }
+
+    .site-header,
+    footer {
+      padding: 16px 0;
+    }
+
+    .site-header a,
+    footer a,
+    .hero a:not(.button) {
+      color: white;
+    }
+
+    .row,
+    .actions,
+    .brand,
+    .nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .row {
+      justify-content: space-between;
+    }
+
+    .brand {
+      font-size: 22px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .brand img {
+      border-radius: 9px;
+    }
+
     .crumb {
       padding: 14px 0;
       font-size: 14px;
     }
 
     .hero {
-      padding: clamp(24px, 5vw, 56px);
+      overflow: hidden;
       border-radius: 20px;
     }
 
-    .hero p {
+    .hero-image {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 440px;
+      object-fit: cover;
+    }
+
+    .hero-intro {
+      padding: clamp(24px, 5vw, 56px);
+    }
+
+    .hero-intro p {
       max-width: 70ch;
     }
 
     .kicker {
+      margin-bottom: 6px;
       color: #ffbe7e;
-      font-weight: bold;
+      font-weight: 700;
     }
 
     h1,
@@ -148,11 +170,13 @@
     }
 
     h2 {
+      color: var(--navy);
       font-size: clamp(22px, 3vw, 30px);
     }
 
     h3 {
       margin-top: 20px;
+      color: var(--navy);
       font-size: 19px;
     }
 
@@ -160,14 +184,13 @@
       margin: 0 0 14px;
     }
 
-    .button,
-    .hero .button {
+    .button {
       display: inline-block;
       padding: 10px 16px;
       border-radius: 10px;
       color: #172331;
       background: var(--orange);
-      font-weight: bold;
+      font-weight: 700;
       text-decoration: none;
     }
 
@@ -233,8 +256,8 @@
       font-size: 14px;
     }
 
-    td,
-    th {
+    th,
+    td {
       padding: 10px;
       border: 1px solid var(--line);
       text-align: left;
@@ -246,7 +269,7 @@
     }
 
     summary {
-      font-weight: bold;
+      font-weight: 700;
       cursor: pointer;
     }
 
@@ -265,6 +288,13 @@
     @media (max-width: 820px) {
       .layout {
         display: block;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .sticky .row {
+        gap: 8px;
+        font-size: 14px;
       }
     }
 
@@ -300,7 +330,9 @@
       {
         "@type": "Article",
         "headline": "Washington, DC to Boston by Train or Bus",
+        "description": "Compare Amtrak and bus fares, Union Station boarding, and Boston arrival stops at Back Bay and South Station.",
         "inLanguage": "en",
+        "image": "https://giftcardzoneeu.com/assets/partners/12go/washington-dc-to-boston.webp",
         "mainEntityOfPage": "https://giftcardzoneeu.com/partners/12go-usa/washington-dc-to-boston/",
         "publisher": {
           "@type": "Organization",
@@ -339,7 +371,7 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header>
+  <header class="site-header">
     <div class="wrap row">
       <a class="brand" href="/">
         <img src="/assets/gz-logo-180.png" width="44" height="44" alt="">
@@ -363,19 +395,29 @@
 
     <article>
       <header class="hero">
-        <p class="kicker">United States · District of Columbia to Massachusetts</p>
-        <h1>Washington, DC to Boston by Train or Bus</h1>
-        <p>
-          If your hotel is near Copley Square, search for a train to
-          <strong>Boston Back Bay</strong>. You can step off before South Station
-          and walk from Dartmouth Street. For a downtown arrival, compare trains
-          and coaches to <strong>South Station</strong>. Their entrances have
-          different street addresses.
-        </p>
+        <img
+          class="hero-image"
+          src="/assets/partners/12go/washington-dc-to-boston.webp"
+          width="1600"
+          height="800"
+          fetchpriority="high"
+          alt="Illustration of the New England shoreline viewed from a passenger train">
 
-        <div class="actions">
-          <a class="button" href="#compare">Compare fares and times ↓</a>
-          <a href="#arrival">Choose your Boston stop</a>
+        <div class="hero-intro">
+          <p class="kicker">United States · District of Columbia to Massachusetts</p>
+          <h1>Washington, DC to Boston by Train or Bus</h1>
+          <p>
+            If your hotel is near Copley Square, search for a train to
+            <strong>Boston Back Bay</strong>. You can step off before South Station
+            and walk from Dartmouth Street. For a downtown arrival, compare trains
+            and coaches to <strong>South Station</strong>. Their entrances have
+            different street addresses.
+          </p>
+
+          <div class="actions">
+            <a class="button" href="#compare">Compare fares and times ↓</a>
+            <a href="#arrival">Choose your Boston stop</a>
+          </div>
         </div>
       </header>
 
@@ -399,7 +441,7 @@
           <section class="card" id="compare">
             <h2>How long is the trip, and what does it cost?</h2>
 
-            <div class="scroll" role="region" aria-label="Fare comparison" tabindex="0">
+            <div class="scroll" role="region" aria-label="Train and bus fare comparison" tabindex="0">
               <table>
                 <caption>
                   One-way examples in US dollars, checked December 3, 2026.
@@ -459,8 +501,8 @@
 
             <h3>Greyhound and FlixBus</h3>
             <p>
-              For a ticket marked Washington Union Station, follow the signs
-              to the bus deck and check your operator’s queue. An Arlington,
+              For a ticket marked Washington Union Station, follow the signs to
+              the bus deck and check your operator’s queue. An Arlington,
               Bethesda, or Dupont Circle departure has a different pickup point.
               For an overnight Union Station departure, check the operator’s
               H Street entrance instructions before you arrive.
