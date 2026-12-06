@@ -18,12 +18,15 @@
   <meta property="og:title" content="Philadelphia to Newark, NJ by Bus">
   <meta property="og:description" content="Compare bus fares, find your Philadelphia boarding stop and plan your arrival at Newark Penn Station.">
   <meta property="og:url" content="https://giftcardzoneeu.com/partners/12go-usa/philadelphia-to-newark-nj/">
-  <meta property="og:image" content="https://giftcardzoneeu.com/assets/gz-logo-180.png">
-  <meta property="og:image:alt" content="GiftCardZoneEU">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://giftcardzoneeu.com/assets/partners/12go/philadelphia-to-newark-nj.webp">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:alt" content="Philadelphia to Newark, New Jersey bus travel guide">
+
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Philadelphia to Newark, NJ by Bus">
   <meta name="twitter:description" content="Bus fares, boarding addresses and arrival details for downtown Newark, New Jersey.">
-  <meta name="twitter:image" content="https://giftcardzoneeu.com/assets/gz-logo-180.png">
+  <meta name="twitter:image" content="https://giftcardzoneeu.com/assets/partners/12go/philadelphia-to-newark-nj.webp">
+  <meta name="twitter:image:alt" content="Philadelphia to Newark, New Jersey bus travel guide">
 
   <style>
     :root {
@@ -92,12 +95,22 @@
     .crumb { padding: 14px 0; font-size: 14px; }
 
     .hero {
-      padding: clamp(25px, 6vw, 64px);
+      overflow: hidden;
       border-radius: 20px;
       color: white;
       background: var(--navy);
     }
 
+    .hero-image {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2 / 1;
+      max-height: 440px;
+      object-fit: cover;
+    }
+
+    .hero-intro { padding: clamp(25px, 6vw, 64px); }
     .hero p { max-width: 65ch; }
     .hero .kicker { margin-bottom: 10px; color: #ffbe7e; font-weight: 700; }
     .hero .actions { margin-top: 20px; }
@@ -171,7 +184,8 @@
       .sticky, .toc, .skip, .actions { display: none; }
       body { padding-bottom: 0; background: white; }
       .layout { display: block; }
-      .hero { color: black; background: white; padding: 0; }
+      .hero { color: black; background: white; }
+      .hero-intro { padding: 12px 0; }
       .hero .kicker { color: black; }
       .scroll { overflow: visible; }
       table { min-width: 0; }
@@ -187,6 +201,7 @@
         "headline": "Philadelphia to Newark, NJ by Bus",
         "description": "Bus fares, travel times, Philadelphia boarding addresses and downtown Newark arrival details.",
         "inLanguage": "en",
+        "image": "https://giftcardzoneeu.com/assets/partners/12go/philadelphia-to-newark-nj.webp",
         "mainEntityOfPage": "https://giftcardzoneeu.com/partners/12go-usa/philadelphia-to-newark-nj/",
         "author": {
           "@type": "Organization",
@@ -253,18 +268,26 @@
 
     <article>
       <header class="hero">
-        <p class="kicker">Pennsylvania → New Jersey</p>
-        <h1>Philadelphia to Newark, NJ by Bus</h1>
-        <p>
-          Heading to downtown Newark? Look for an arrival at
-          <strong>1 Raymond Plaza West</strong>, beside Newark Penn Station.
-          In Philadelphia, check the boarding address before you leave.
-          The Filbert Street terminal and the 30th Street stop are in
-          different parts of the city.
-        </p>
-        <div class="actions">
-          <a class="button" href="#fares">Compare bus fares</a>
-          <a href="#boarding">Find your boarding stop</a>
+        <img
+          class="hero-image"
+          src="/assets/partners/12go/philadelphia-to-newark-nj.webp"
+          fetchpriority="high"
+          alt="">
+
+        <div class="hero-intro">
+          <p class="kicker">Pennsylvania → New Jersey</p>
+          <h1>Philadelphia to Newark, NJ by Bus</h1>
+          <p>
+            Heading to downtown Newark? Look for an arrival at
+            <strong>1 Raymond Plaza West</strong>, beside Newark Penn Station.
+            In Philadelphia, check the boarding address before you leave.
+            The Filbert Street terminal and the 30th Street stop are in
+            different parts of the city.
+          </p>
+          <div class="actions">
+            <a class="button" href="#fares">Compare bus fares</a>
+            <a href="#boarding">Find your boarding stop</a>
+          </div>
         </div>
       </header>
 
