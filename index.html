@@ -61,18 +61,38 @@
     .logo {
       display: flex;
       align-items: center;
-      gap: 12px;
-      font-weight: 900;
-      font-size: 22px;
-      white-space: nowrap;
+      gap: 10px;
+      min-width: 0;
+      font-weight: 800;
     }
 
     .logo img {
-      width: 44px;
-      height: 44px;
-      border-radius: 14px;
-      object-fit: cover;
-      flex: 0 0 auto;
+      width: 52px;
+      height: 52px;
+      object-fit: contain;
+      flex: none;
+    }
+
+    .logo-copy {
+      display: grid;
+      gap: 2px;
+    }
+
+    .logo-name {
+      color: #e3dcff;
+      font-size: clamp(16px, 2.5vw, 22px);
+    }
+
+    .logo-plane {
+      display: inline-block;
+      color: #ffda47;
+      transform: translateY(-.22em) rotate(-18deg);
+    }
+
+    .logo-tagline {
+      color: #ffe568;
+      font-size: clamp(12px, 2.8vw, 17px);
+      line-height: 1.25;
     }
 
     .nav-links {
@@ -331,8 +351,7 @@
       .nav { margin-bottom: 34px; }
       .nav-links { display: none; }
       .mobile-menu { display: block; }
-      .logo { font-size: 20px; }
-      .logo img { width: 38px; height: 38px; border-radius: 12px; }
+      .logo img { width: 44px; height: 44px; }
       .hero h1 { font-size: clamp(42px, 11vw, 62px); line-height: 1.04; letter-spacing: -1.4px; }
       .hero p { font-size: 19px; }
       .btn { padding: 13px 17px; font-size: 15px; }
@@ -351,8 +370,8 @@
       .wrap { padding: 0 14px; }
       .hero { border-radius: 0 0 30px 30px; padding: 24px 0 44px; }
       .nav { margin-bottom: 30px; }
-      .logo { font-size: 18px; gap: 10px; }
-      .logo img { width: 34px; height: 34px; }
+      .logo { gap: 6px; }
+      .logo img { width: 40px; height: 40px; }
       .hero h1 { font-size: clamp(38px, 12vw, 52px); letter-spacing: -1px; }
       .hero p { font-size: 17px; line-height: 1.5; }
       .hero-actions { display: grid; grid-template-columns: 1fr; max-width: 280px; }
@@ -374,9 +393,12 @@
   <header class="hero">
     <div class="wrap">
       <nav class="nav" aria-label="Main navigation">
-        <a class="logo" href="/">
+        <a class="logo" href="/" aria-label="GiftCardZoneEU home">
           <img src="/assets/gz-logo.png" alt="" width="44" height="44">
-          <span>GiftCardZoneEU</span>
+          <span class="logo-copy">
+            <span class="logo-name">GiftCardZoneEU <span class="logo-plane" aria-hidden="true">✈︎</span></span>
+            <span class="logo-tagline">Travel • Tickets • Routes • Deals</span>
+          </span>
         </a>
 
         <div class="nav-links">
