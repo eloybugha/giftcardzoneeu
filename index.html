@@ -23,9 +23,17 @@
   <meta property="og:url" content="https://giftcardzoneeu.com/">
   <meta name="twitter:card" content="summary_large_image">
 
+  <link rel="preload" as="image" href="/assets/coastal-train.webp">
   <script src="/assets/ga.js" defer></script>
 
   <style>
+    :root {
+      --navy: #041532;
+      --gold: #ffd34a;
+      --ink: #111827;
+      --muted: #5b6475;
+    }
+
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
 
@@ -33,44 +41,55 @@
       margin: 0;
       font-family: Inter, Arial, sans-serif;
       background: #f4f6fb;
-      color: #111827;
+      color: var(--ink);
     }
 
     a { color: inherit; text-decoration: none; }
     img { display: block; max-width: 100%; }
     .wrap { max-width: 1180px; margin: auto; padding: 0 18px; }
 
-    .hero {
-      background:
-        radial-gradient(circle at 15% 20%, rgba(255,255,255,.22), transparent 25%),
-        linear-gradient(135deg, #1455ff 0%, #7c3aed 42%, #ff7a1a 100%);
-      color: #fff;
-      border-radius: 0 0 42px 42px;
-      padding: 38px 0 72px;
-      box-shadow: 0 20px 55px rgba(31,41,55,.18);
+    a:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid #334bd4;
+      outline-offset: 3px;
     }
 
-    .nav {
+    /* Homepage header */
+    .travel-cover {
+      background: var(--navy);
+      color: #fff;
+      text-align: center;
+    }
+
+    .travel-nav {
       display: flex;
-      justify-content: space-between;
       align-items: center;
-      gap: 16px;
-      margin-bottom: 56px;
+      gap: clamp(12px, 4vw, 36px);
+      max-width: 1180px;
+      margin: auto;
+      padding: 8px clamp(12px, 4vw, 48px);
+      font-weight: 700;
+    }
+
+    .travel-nav > a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
     }
 
     .logo {
-      display: flex;
-      align-items: center;
       gap: 10px;
       min-width: 0;
+      margin-right: auto;
+      text-align: left;
       font-weight: 800;
     }
 
     .logo img {
       width: 52px;
       height: 52px;
-      object-fit: contain;
       flex: none;
+      object-fit: contain;
     }
 
     .logo-copy { display: grid; gap: 2px; }
@@ -92,108 +111,111 @@
       line-height: 1.25;
     }
 
-    .nav-links {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      justify-content: flex-end;
+    .travel-nav .travel-link {
+      color: var(--gold);
+      text-decoration: underline;
+      text-decoration-thickness: 3px;
+      text-underline-offset: 7px;
     }
 
-    .nav-links a {
-      background: rgba(255,255,255,.16);
-      border: 1px solid rgba(255,255,255,.22);
-      padding: 10px 14px;
-      border-radius: 999px;
-      font-weight: 800;
-      font-size: 14px;
+    .cover-title {
+      border-top: 1px solid #33425f;
+      padding: clamp(18px, 3vw, 32px) 10px 0;
     }
 
-    .mobile-menu { display: none; position: relative; }
+    .cover-title h1 {
+      margin: 0;
+      color: var(--gold);
+      font-size: clamp(25px, 6.6vw, 54px);
+      line-height: 1.12;
+    }
 
-    .mobile-menu summary {
+    .cover-title p {
+      margin: 3px 0 0;
+      color: #b3bde5;
+      font-size: clamp(16px, 4vw, 25px);
+      font-weight: 700;
+    }
+
+    /* Three icons above, two centered below */
+    .travel-modes {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 12px 0;
+      width: min(72%, 340px);
+      margin: 16px auto 0;
+      padding: 0;
       list-style: none;
-      cursor: pointer;
-      width: 46px;
-      height: 46px;
+    }
+
+    .travel-modes li {
+      grid-column: span 2;
       display: grid;
-      place-items: center;
-      border: 1px solid rgba(255,255,255,.30);
-      border-radius: 14px;
-      background: rgba(255,255,255,.16);
-      color: #fff;
-      font-size: 25px;
-      font-weight: 900;
+      justify-items: center;
+      gap: 3px;
+      color: var(--gold);
+      font-size: clamp(14px, 3vw, 18px);
+      font-weight: 700;
     }
 
-    .mobile-menu summary::-webkit-details-marker { display: none; }
+    .travel-modes li:nth-child(4) { grid-column: 2 / span 2; }
 
-    .mobile-menu-links {
-      position: absolute;
-      top: 54px;
-      right: 0;
-      z-index: 20;
-      width: 210px;
-      padding: 10px;
-      display: grid;
-      gap: 7px;
-      border: 1px solid rgba(255,255,255,.24);
-      border-radius: 18px;
-      background: rgba(17,24,39,.97);
-      box-shadow: 0 18px 40px rgba(0,0,0,.28);
+    .travel-modes li::before {
+      content: "";
+      width: 40px;
+      height: 32px;
+      background: url("/assets/travel-icons.png") no-repeat;
+      background-size: 200px 32px;
     }
 
-    .mobile-menu-links a {
-      padding: 11px 13px;
-      border-radius: 11px;
-      color: #fff;
-      font-size: 15px;
-      font-weight: 850;
+    .travel-modes li:nth-child(2)::before { background-position: -40px 0; }
+    .travel-modes li:nth-child(3)::before { background-position: -80px 0; }
+    .travel-modes li:nth-child(4)::before { background-position: -120px 0; }
+    .travel-modes li:nth-child(5)::before { background-position: -160px 0; }
+
+    .coastal-scene {
+      height: clamp(190px, 56vw, 420px);
+      background:
+        linear-gradient(to bottom, var(--navy), transparent 16%,
+                        transparent 80%, var(--navy)),
+        url("/assets/coastal-train.webp") center 59% / cover no-repeat;
     }
 
-    .mobile-menu-links a:hover { background: rgba(255,255,255,.12); }
-    .hero-content { max-width: 920px; }
+    .route-action { padding: 0 12px 22px; }
 
-    .hero h1 {
-      font-size: clamp(42px, 7vw, 78px);
-      line-height: 1.05;
-      margin: 0 0 20px;
-      letter-spacing: -2px;
-      max-width: 900px;
+    .route-action p {
+      margin: 0 0 12px;
+      font-size: clamp(17px, 4vw, 25px);
     }
 
-    .hero p {
-      font-size: clamp(17px, 2.8vw, 25px);
-      line-height: 1.45;
-      margin: 0 0 26px;
-      max-width: 860px;
-      color: rgba(255,255,255,.92);
+    .route-action a {
+      display: inline-block;
+      padding: 12px 36px;
+      border-radius: 10px;
+      background: linear-gradient(#ffdc66, #f1b514);
+      color: #09172b;
+      font-size: clamp(18px, 4vw, 24px);
+      font-weight: 800;
     }
 
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .travel-cover a:focus-visible,
+    footer a:focus-visible { outline-color: white; }
 
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      border-radius: 999px;
-      padding: 14px 20px;
-      font-weight: 900;
-      box-shadow: 0 14px 30px rgba(0,0,0,.18);
-    }
-
-    .btn.primary { background: #fff; color: #111827; }
-    .btn.dark { background: #111827; color: #fff; }
-
-    section { padding: 52px 0 0; }
+    /* Travel guides */
+    main section { padding: 52px 0 0; }
     .section-head { margin-bottom: 22px; }
-    h2 { margin: 0; font-size: clamp(30px, 4vw, 46px); letter-spacing: -1px; }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(30px, 4vw, 46px);
+      letter-spacing: -1px;
+    }
 
     .section-head p {
       margin: 8px 0 0;
-      color: #5b6475;
-      font-size: 17px;
       max-width: 750px;
+      color: var(--muted);
+      font-size: 17px;
       line-height: 1.55;
     }
 
@@ -206,10 +228,10 @@
     .card {
       position: relative;
       overflow: hidden;
+      min-height: 100%;
       background: #fff;
       border-radius: 30px;
-      box-shadow: 0 18px 45px rgba(17,24,39,.10);
-      min-height: 100%;
+      box-shadow: 0 18px 45px rgba(17, 24, 39, .10);
       transition: transform .2s ease;
     }
 
@@ -231,31 +253,36 @@
       letter-spacing: -.5px;
     }
 
-    .card p { margin: 0; color: #5b6475; font-size: 18px; line-height: 1.45; }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.45;
+    }
 
     .flag {
       position: absolute;
       top: 18px;
       left: 18px;
+      z-index: 1;
       background: #fff;
       border-radius: 999px;
       padding: 8px 13px;
       font-size: 25px;
-      z-index: 3;
-      box-shadow: 0 10px 22px rgba(0,0,0,.14);
+      box-shadow: 0 10px 22px rgba(0, 0, 0, .14);
     }
 
     .arrow {
       position: absolute;
       right: 22px;
       bottom: 22px;
-      width: 54px;
-      height: 54px;
-      border-radius: 999px;
-      background: #050505;
-      color: #fff;
       display: grid;
       place-items: center;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: #050505;
+      color: #fff;
       font-size: 24px;
       font-weight: 900;
     }
@@ -267,16 +294,16 @@
     }
 
     .destinations a {
-      background: #fff;
-      border-radius: 24px;
-      padding: 22px;
       display: flex;
       gap: 13px;
       align-items: center;
-      box-shadow: 0 16px 35px rgba(17,24,39,.08);
+      background: #fff;
+      border-radius: 24px;
+      padding: 22px;
+      box-shadow: 0 16px 35px rgba(17, 24, 39, .08);
     }
 
-    .destinations span { font-size: 32px; flex: 0 0 auto; }
+    .destinations span { font-size: 32px; flex: none; }
     .destinations strong { display: block; font-size: 19px; margin-bottom: 5px; }
     .destinations small { color: #6b7280; font-size: 14px; line-height: 1.35; }
 
@@ -287,41 +314,52 @@
       margin-bottom: 30px;
     }
 
-    .tips > div, .route-cards article {
+    .tips > div,
+    .route-cards article {
       background: #fff;
       border-radius: 26px;
       padding: 24px;
-      box-shadow: 0 16px 35px rgba(17,24,39,.08);
+      box-shadow: 0 16px 35px rgba(17, 24, 39, .08);
     }
 
     .tips b { display: block; font-size: 19px; margin-bottom: 12px; }
     .tips p { margin: 0; color: #374151; line-height: 1.55; font-size: 16px; }
     .route-cards h3 { margin: 0 0 12px; font-size: 21px; }
 
-    .route-cards a, .faq p a, .disclosure a, footer a {
+    .route-cards a,
+    .faq p a,
+    .disclosure a {
       color: #334bd4;
       text-decoration: underline;
       text-underline-offset: 3px;
     }
 
-    .faq { display: grid; gap: 12px; margin-bottom: 30px; }
+    .faq { display: grid; gap: 12px; margin-bottom: 24px; }
 
     .faq details {
-      background: #fff;
+      background: white;
       border-radius: 18px;
       padding: 18px 22px;
-      box-shadow: 0 12px 28px rgba(17,24,39,.07);
+      box-shadow: 0 10px 26px rgba(17, 24, 39, .07);
     }
 
     .faq summary { cursor: pointer; font-weight: 800; font-size: 18px; }
     .faq p { color: #374151; line-height: 1.55; margin: 12px 0 0; }
-    .disclosure { font-size: 14px; color: #5b6475; line-height: 1.5; margin: 0 0 42px; }
+    .disclosure { font-size: 14px; color: var(--muted); line-height: 1.5; margin: 0 0 42px; }
 
     footer {
       text-align: center;
-      color: #6b7280;
-      padding: 34px 18px 44px;
-      font-size: 16px;
+      padding: 32px 18px 44px;
+      border-top: 2px solid #edc44c;
+      background: var(--navy);
+      color: #d5ddf0;
+    }
+
+    .footer-brand {
+      display: block;
+      margin-bottom: 16px;
+      color: var(--gold);
+      font-size: 24px;
     }
 
     footer nav {
@@ -332,30 +370,13 @@
       margin-bottom: 14px;
     }
 
-    a:focus-visible, summary:focus-visible {
-      outline: 3px solid #111827;
-      outline-offset: 3px;
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .card { transition: none; }
-      .card:hover { transform: none; }
+    footer a {
+      color: #e4eafa;
+      text-decoration: underline;
+      text-underline-offset: 3px;
     }
 
     @media (max-width: 800px) {
-      .hero { padding: 28px 0 52px; }
-      .nav { margin-bottom: 34px; }
-      .nav-links { display: none; }
-      .mobile-menu { display: block; }
-      .logo img { width: 44px; height: 44px; }
-      .hero h1 {
-        font-size: clamp(42px, 7vw, 48px);
-        line-height: 1.04;
-        letter-spacing: -1.4px;
-      }
-      .hero p { font-size: 19px; }
-      .btn { padding: 13px 17px; font-size: 15px; }
       .grid { gap: 16px; }
       .card { border-radius: 24px; }
       .card img { height: 210px; }
@@ -367,17 +388,17 @@
       .tips { grid-template-columns: 1fr; }
     }
 
-    @media (max-width: 520px) {
-      .wrap { padding: 0 14px; }
-      .hero { border-radius: 0 0 30px 30px; padding: 24px 0 44px; }
-      .nav { margin-bottom: 30px; }
+    @media (max-width: 600px) {
+      .travel-nav { gap: 10px; padding-inline: 10px; font-size: 14px; }
       .logo { gap: 6px; }
       .logo img { width: 40px; height: 40px; }
-      .hero h1 { font-size: clamp(38px, 12vw, 52px); letter-spacing: -1px; }
-      .hero p { font-size: 17px; line-height: 1.5; }
-      .hero-actions { display: grid; grid-template-columns: 1fr; max-width: 280px; }
-      .btn { width: 100%; }
-      section { padding-top: 44px; }
+      .logo-name { font-size: 15px; }
+      .logo-tagline { font-size: 10px; }
+    }
+
+    @media (max-width: 520px) {
+      .wrap { padding: 0 14px; }
+      main section { padding-top: 44px; }
       .grid, .destinations { grid-template-columns: 1fr; gap: 16px; }
       .card img { height: 190px; }
       .card h3 { font-size: 23px; }
@@ -388,47 +409,51 @@
       .tips { gap: 14px; }
       .tips > div, .route-cards article { padding: 18px; border-radius: 20px; }
     }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .card { transition: none; }
+      .card:hover { transform: none; }
+    }
   </style>
 </head>
+
 <body>
-  <header class="hero">
-    <div class="wrap">
-      <nav class="nav" aria-label="Main navigation">
-        <a class="logo" href="/" aria-label="GiftCardZoneEU home">
-          <img src="/assets/gz-logo.png" alt="" width="44" height="44">
-          <span class="logo-copy">
-            <span class="logo-name">GiftCardZoneEU <span class="logo-plane" aria-hidden="true">✈︎</span></span>
-            <span class="logo-tagline">Travel • Tickets • Routes • Deals</span>
+  <header class="travel-cover">
+    <nav class="travel-nav" aria-label="Main navigation">
+      <a class="logo" href="/" aria-label="GiftCardZoneEU home">
+        <img src="/assets/gz-logo.png" alt="" width="52" height="52">
+        <span class="logo-copy">
+          <span class="logo-name">
+            GiftCardZoneEU <span class="logo-plane" aria-hidden="true">✈︎</span>
           </span>
-        </a>
+          <span class="logo-tagline">Travel • Tickets • Routes • Deals</span>
+        </span>
+      </a>
 
-        <div class="nav-links">
-          <a href="/travel/">Travel Guides</a>
-          <a href="/travel/germany/">Germany</a>
-          <a href="/partners/">Travel Partners</a>
-          <a href="/affiliate-disclosure/">Disclosure</a>
-        </div>
+      <a class="travel-link" href="/travel/">Travel</a>
+      <a href="/partners/">Partners</a>
+    </nav>
 
-        <details class="mobile-menu">
-          <summary aria-label="Navigation menu">☰</summary>
-          <div class="mobile-menu-links">
-            <a href="/travel/">Travel Guides</a>
-            <a href="/travel/germany/">Germany</a>
-            <a href="/partners/">Travel Partners</a>
-            <a href="/affiliate-disclosure/">Disclosure</a>
-          </div>
-        </details>
-      </nav>
+    <div class="cover-title">
+      <h1>Travel Tickets &amp; Booking</h1>
+      <p>GiftCardZoneEU</p>
+    </div>
 
-      <div class="hero-content">
-        <h1>Where to Stay in Europe &amp; How to Get Around Asia and the US</h1>
-        <p>Choose a neighborhood for your next European city stay, or compare the stations, piers and transfers on a route in Asia or the United States.</p>
-        <div class="hero-actions">
-          <a class="btn primary" href="/travel/">Browse All Destinations</a>
-          <a class="btn dark" href="#routes">Compare Transport Routes ↓</a>
-          <a class="btn dark" href="/travel/germany/">Explore Germany Guides →</a>
-        </div>
-      </div>
+    <ul class="travel-modes" aria-label="Travel categories">
+      <li>Bus</li>
+      <li>Train</li>
+      <li>Ferry</li>
+      <li>Flights</li>
+      <li>Hotels</li>
+    </ul>
+
+    <div class="coastal-scene" role="img"
+         aria-label="A passenger train following the coast"></div>
+
+    <div class="route-action">
+      <p>Compare bus, train &amp; ferry tickets</p>
+      <a href="#routes">Explore routes</a>
     </div>
   </header>
 
@@ -442,7 +467,8 @@
       <div class="grid">
         <a class="card" href="/travel/germany/erding/">
           <span class="flag" aria-hidden="true">🇩🇪</span>
-          <img src="/assets/travel/germany/erding-hero.webp" alt="Erding, Bavaria" loading="eager">
+          <img src="/assets/travel/germany/erding-hero.webp"
+               alt="Erding, Bavaria" loading="eager">
           <div class="card-body">
             <h3>Where to Stay in Erding</h3>
             <p>Spending the day at Therme Erding or catching an early flight? Compare the spa area, Old Town and airport stays.</p>
@@ -452,7 +478,8 @@
 
         <a class="card" href="/travel/germany/freising/">
           <span class="flag" aria-hidden="true">🇩🇪</span>
-          <img src="/assets/travel/germany/freising-hero.webp" alt="Freising, Bavaria" loading="lazy">
+          <img src="/assets/travel/germany/freising-hero.webp"
+               alt="Freising, Bavaria" loading="lazy">
           <div class="card-body">
             <h3>Where to Stay in Freising</h3>
             <p>Choose between an evening in the Old Town, a visit to Weihenstephan and a shorter walk to your train.</p>
@@ -462,7 +489,8 @@
 
         <a class="card" href="/travel/belgium/">
           <span class="flag" aria-hidden="true">🇧🇪</span>
-          <img src="/assets/travel/belgium/belgium-hero.webp" alt="Grand Place in Brussels, Belgium" loading="lazy">
+          <img src="/assets/travel/belgium/belgium-hero.webp"
+               alt="Grand Place in Brussels, Belgium" loading="lazy">
           <div class="card-body">
             <h3>Belgium Hotel Guides</h3>
             <p>Explore Belgian destinations and compare places to stay.</p>
@@ -472,7 +500,8 @@
 
         <a class="card" href="/partners/12go-philippines/">
           <span class="flag" aria-hidden="true">🇵🇭</span>
-          <img src="/assets/partners/12go-philippines/12go-philippines-hero.webp" alt="Ferry traveling in the Philippines" loading="lazy">
+          <img src="/assets/partners/12go-philippines/12go-philippines-hero.webp"
+               alt="Ferry traveling in the Philippines" loading="lazy">
           <div class="card-body">
             <h3>12Go Philippines Transport</h3>
             <p>Explore ferry, bus, van and transfer route ideas.</p>
@@ -491,19 +520,34 @@
       <div class="destinations">
         <a href="/travel/germany/">
           <span aria-hidden="true">🇩🇪</span>
-          <div><strong>Germany</strong><small>City stays and hotel areas</small></div>
+          <div>
+            <strong>Germany</strong>
+            <small>City stays and hotel areas</small>
+          </div>
         </a>
+
         <a href="/travel/germany/burghausen/">
           <span aria-hidden="true">🏰</span>
-          <div><strong>Burghausen</strong><small>Old Town and castle stays</small></div>
+          <div>
+            <strong>Burghausen</strong>
+            <small>Old Town and castle stays</small>
+          </div>
         </a>
+
         <a href="/travel/germany/moenchengladbach-travel-packages/">
           <span aria-hidden="true">🏟️</span>
-          <div><strong>Mönchengladbach</strong><small>City and football trips</small></div>
+          <div>
+            <strong>Mönchengladbach</strong>
+            <small>City and football trips</small>
+          </div>
         </a>
+
         <a href="/travel/">
           <span aria-hidden="true">🌍</span>
-          <div><strong>All Travel Guides</strong><small>Browse more countries</small></div>
+          <div>
+            <strong>All Travel Guides</strong>
+            <small>Browse more countries</small>
+          </div>
         </a>
       </div>
     </section>
@@ -516,17 +560,23 @@
 
       <div class="tips route-cards">
         <article>
-          <h3><a href="/partners/12go-japan/kyoto-to-uji/">Kyoto to Uji by train</a></h3>
+          <h3>
+            <a href="/partners/12go-japan/kyoto-to-uji/">Kyoto to Uji by train</a>
+          </h3>
           <p>JR Uji and Keihan Uji are different stations. Compare the trip from your starting point in Kyoto and the walk from each station to Byodoin before choosing your return route.</p>
         </article>
 
         <article>
-          <h3><a href="/partners/12go-thailand/bangkok-to-koh-tao/">Bangkok to Koh Tao by bus, train and ferry</a></h3>
+          <h3>
+            <a href="/partners/12go-thailand/bangkok-to-koh-tao/">Bangkok to Koh Tao by bus, train and ferry</a>
+          </h3>
           <p>The ferry is only one leg of this journey. Check which mainland pier your ticket uses and whether the connection from the bus or railway station is included.</p>
         </article>
 
         <article>
-          <h3><a href="/partners/12go-usa/baltimore-to-philadelphia/">Baltimore to Philadelphia by train or bus</a></h3>
+          <h3>
+            <a href="/partners/12go-usa/baltimore-to-philadelphia/">Baltimore to Philadelphia by train or bus</a>
+          </h3>
           <p>Compare the rail trip into 30th Street Station with the bus stops listed for your departure. Include the last leg to your hotel when weighing the fare against the journey time.</p>
         </article>
       </div>
@@ -598,6 +648,8 @@
   </main>
 
   <footer>
+    <strong class="footer-brand">GiftCardZoneEU</strong>
+
     <nav aria-label="Footer navigation">
       <a href="/travel/">Travel Guides</a>
       <a href="/travel/germany/">Germany</a>
@@ -608,6 +660,7 @@
       <a href="/terms/">Terms of Service</a>
       <a href="/affiliate-disclosure/">Affiliate Disclosure</a>
     </nav>
+
     <span>© <span id="year">2026</span> GiftCardZoneEU · Travel Guides</span>
   </footer>
 
