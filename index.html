@@ -73,10 +73,7 @@
       flex: none;
     }
 
-    .logo-copy {
-      display: grid;
-      gap: 2px;
-    }
+    .logo-copy { display: grid; gap: 2px; }
 
     .logo-name {
       color: #e3dcff;
@@ -352,7 +349,11 @@
       .nav-links { display: none; }
       .mobile-menu { display: block; }
       .logo img { width: 44px; height: 44px; }
-      .hero h1 { font-size: clamp(42px, 11vw, 62px); line-height: 1.04; letter-spacing: -1.4px; }
+      .hero h1 {
+        font-size: clamp(42px, 7vw, 48px);
+        line-height: 1.04;
+        letter-spacing: -1.4px;
+      }
       .hero p { font-size: 19px; }
       .btn { padding: 13px 17px; font-size: 15px; }
       .grid { gap: 16px; }
@@ -423,9 +424,9 @@
         <h1>Where to Stay in Europe 2026: City &amp; Hotel Guides</h1>
         <p>Choose a neighborhood for your next European city stay, or compare the stations, piers and transfers on a route in Asia or the United States.</p>
         <div class="hero-actions">
-          <a class="btn primary" href="/travel/germany/">Explore Germany Guides →</a>
-          <a class="btn dark" href="/travel/">Browse All Destinations</a>
+          <a class="btn primary" href="/travel/">Browse All Destinations</a>
           <a class="btn dark" href="#routes">Compare Transport Routes ↓</a>
+          <a class="btn dark" href="/travel/germany/">Explore Germany Guides →</a>
         </div>
       </div>
     </div>
