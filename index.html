@@ -46,7 +46,12 @@
 
     a { color: inherit; text-decoration: none; }
     img { display: block; max-width: 100%; }
-    .wrap { max-width: 1180px; margin: auto; padding: 0 18px; }
+
+    .wrap {
+      max-width: 1180px;
+      margin: auto;
+      padding: 0 18px;
+    }
 
     a:focus-visible,
     summary:focus-visible {
@@ -137,41 +142,48 @@
       font-weight: 700;
     }
 
-    /* Three icons above, two centered below */
+    /* Each icon and its label form one link */
     .travel-modes {
       display: grid;
       grid-template-columns: repeat(6, minmax(0, 1fr));
-      gap: 12px 0;
+      gap: 9px 0;
       width: min(72%, 340px);
-      margin: 16px auto 0;
+      margin: 14px auto 0;
       padding: 0;
       list-style: none;
     }
 
-    .travel-modes li {
-      grid-column: span 2;
+    .travel-modes li { grid-column: span 2; }
+    .travel-modes li:nth-child(4) { grid-column: 2 / span 2; }
+
+    .travel-modes a {
       display: grid;
       justify-items: center;
+      align-content: center;
       gap: 3px;
+      width: 100%;
+      min-height: 48px;
+      padding: 3px 0;
+      border-radius: 6px;
       color: var(--gold);
       font-size: clamp(14px, 3vw, 18px);
       font-weight: 700;
     }
 
-    .travel-modes li:nth-child(4) { grid-column: 2 / span 2; }
-
-    .travel-modes li::before {
-      content: "";
-      width: 40px;
-      height: 32px;
-      background: url("/assets/travel-icons.png") no-repeat;
-      background-size: 200px 32px;
+    .travel-modes svg {
+      display: block;
+      width: 42px;
+      height: 34px;
     }
 
-    .travel-modes li:nth-child(2)::before { background-position: -40px 0; }
-    .travel-modes li:nth-child(3)::before { background-position: -80px 0; }
-    .travel-modes li:nth-child(4)::before { background-position: -120px 0; }
-    .travel-modes li:nth-child(5)::before { background-position: -160px 0; }
+    .travel-modes a:hover span,
+    .travel-modes a:focus-visible span {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .travel-cover a:focus-visible,
+    footer a:focus-visible { outline-color: #fff; }
 
     .coastal-scene {
       height: clamp(190px, 56vw, 420px);
@@ -197,9 +209,6 @@
       font-size: clamp(18px, 4vw, 24px);
       font-weight: 800;
     }
-
-    .travel-cover a:focus-visible,
-    footer a:focus-visible { outline-color: white; }
 
     /* Travel guides */
     main section { padding: 52px 0 0; }
@@ -228,7 +237,6 @@
     .card {
       position: relative;
       overflow: hidden;
-      min-height: 100%;
       background: #fff;
       border-radius: 30px;
       box-shadow: 0 18px 45px rgba(17, 24, 39, .10);
@@ -323,7 +331,7 @@
     }
 
     .tips b { display: block; font-size: 19px; margin-bottom: 12px; }
-    .tips p { margin: 0; color: #374151; line-height: 1.55; font-size: 16px; }
+    .tips p { margin: 0; color: #374151; line-height: 1.55; }
     .route-cards h3 { margin: 0 0 12px; font-size: 21px; }
 
     .route-cards a,
@@ -337,7 +345,7 @@
     .faq { display: grid; gap: 12px; margin-bottom: 24px; }
 
     .faq details {
-      background: white;
+      background: #fff;
       border-radius: 18px;
       padding: 18px 22px;
       box-shadow: 0 10px 26px rgba(17, 24, 39, .07);
@@ -441,15 +449,79 @@
     </div>
 
     <ul class="travel-modes" aria-label="Travel categories">
-      <li>Bus</li>
-      <li>Train</li>
-      <li>Ferry</li>
-      <li>Flights</li>
-      <li>Hotels</li>
+      <li>
+        <a href="/partners/12go-usa/baltimore-to-philadelphia/"
+           aria-label="Bus guide: Baltimore to Philadelphia">
+          <svg aria-hidden="true" viewBox="0 0 32 32" fill="none"
+               stroke="currentColor" stroke-width="2.4"
+               stroke-linecap="round" stroke-linejoin="round">
+            <rect x="5" y="3" width="22" height="23" rx="5"/>
+            <rect x="8" y="8" width="16" height="9" rx="2"/>
+            <path d="M12 5.5h8M8 26v3m16-3v3M9 21h2m10 0h2"/>
+          </svg>
+          <span>Bus</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="/partners/12go-japan/kyoto-to-uji/"
+           aria-label="Train guide: Kyoto to Uji">
+          <svg aria-hidden="true" viewBox="0 0 32 32" fill="none"
+               stroke="currentColor" stroke-width="2.4"
+               stroke-linecap="round" stroke-linejoin="round">
+            <rect x="7" y="2" width="18" height="21" rx="5"/>
+            <rect x="10" y="6" width="12" height="8" rx="2"/>
+            <path d="m11 23-5 7m15-7 5 7M9 27h14M11 18h2m6 0h2"/>
+          </svg>
+          <span>Train</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="/partners/12go-thailand/bangkok-to-koh-tao/"
+           aria-label="Ferry connections: Bangkok to Koh Tao">
+          <svg aria-hidden="true" viewBox="0 0 32 32" fill="none"
+               stroke="currentColor" stroke-width="2.4"
+               stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 15V8h18v7M12 8V4h8v4"/>
+            <path d="m3 17 13-5 13 5-5 8M3 17l5 8m8-13v12"/>
+            <path d="M2 27q3.5 4 7 0 3.5 4 7 0 3.5 4 7 0 3.5 4 7 0"/>
+          </svg>
+          <span>Ferry</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="https://www.tkqlhce.com/click-101586981-15915048"
+           rel="sponsored" aria-label="Flights with MyTrip">
+          <svg aria-hidden="true" viewBox="0 0 32 32" fill="currentColor">
+            <path d="M29 3c-1.2-1.2-3.1-.6-4.6.9l-6.1 6.2L5 7.3
+                     2.8 9.5l10.5 5.8-5.8 6.4-4.2-.8-1.8 1.8
+                     5.7 2.7 2.7 5.2 1.8-1.8-.8-4.1 6.4-5.8
+                     5.8 10.4 2.2-2.2-2.8-13.2 6.1-6.2
+                     C30 6.2 30.3 4.3 29 3Z"/>
+          </svg>
+          <span>Flights</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="https://www.jdoqocy.com/click-101586981-13761944"
+           rel="sponsored" aria-label="Hotels with Trip.com">
+          <svg aria-hidden="true" viewBox="0 0 32 32" fill="none"
+               stroke="currentColor" stroke-width="2.4"
+               stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 6v21m26-8v8M3 22h26M4 19h25"/>
+            <circle cx="9" cy="13" r="3" fill="currentColor"/>
+            <path d="M14 11h10a5 5 0 0 1 5 5v3H14Z" fill="currentColor"/>
+          </svg>
+          <span>Hotels</span>
+        </a>
+      </li>
     </ul>
 
     <div class="coastal-scene" role="img"
-         aria-label="A passenger train following the coast"></div>
+         aria-label="Passenger train following the coast"></div>
 
     <div class="route-action">
       <p>Compare bus, train &amp; ferry tickets</p>
