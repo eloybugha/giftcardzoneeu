@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Where to Stay in Europe 2026: City &amp; Hotel Guides | GiftCardZoneEU</title>
-  <meta name="description" content="Explore where to stay in European cities, compare hotel areas and plan trips with practical destination guides. Find transport routes and booking options for your next journey.">
+  <title>Where to Stay in Europe, Asia and the US | City Guides | GiftCardZoneEU</title>
+  <meta name="description" content="Plan where to stay in Europe, Asia and the US. Explore city guides and compare hotel areas with the stations, airports and ferry connections on your itinerary.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://giftcardzoneeu.com/">
 
@@ -17,7 +17,7 @@
 
   <meta name="google-adsense-account" content="ca-pub-1082579405686017">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Where to Stay in Europe 2026: City &amp; Hotel Guides | GiftCardZoneEU">
+  <meta property="og:title" content="Where to Stay in Europe, Asia and the US | City Guides | GiftCardZoneEU">
   <meta property="og:description" content="Explore city hotel guides, the best areas to stay and practical transport planning ideas.">
   <meta property="og:image" content="https://giftcardzoneeu.com/assets/gz-logo.png">
   <meta property="og:url" content="https://giftcardzoneeu.com/">
@@ -59,7 +59,6 @@
       outline-offset: 3px;
     }
 
-    /* Homepage header */
     .travel-cover {
       background: var(--navy);
       color: #fff;
@@ -116,7 +115,7 @@
       line-height: 1.25;
     }
 
-    .travel-nav .travel-link {
+    .travel-link {
       color: var(--gold);
       text-decoration: underline;
       text-decoration-thickness: 3px;
@@ -135,14 +134,6 @@
       line-height: 1.12;
     }
 
-    .cover-title p {
-      margin: 3px 0 0;
-      color: #b3bde5;
-      font-size: clamp(16px, 4vw, 25px);
-      font-weight: 700;
-    }
-
-    /* Each icon and its label form one link */
     .travel-modes {
       display: grid;
       grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -210,7 +201,6 @@
       font-weight: 800;
     }
 
-    /* Travel guides */
     main section { padding: 52px 0 0; }
     .section-head { margin-bottom: 22px; }
 
@@ -342,6 +332,19 @@
       text-underline-offset: 3px;
     }
 
+    .region-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      margin-top: 12px;
+    }
+
+    .region-links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+    }
+
     .faq { display: grid; gap: 12px; margin-bottom: 24px; }
 
     .faq details {
@@ -445,7 +448,6 @@
 
     <div class="cover-title">
       <h1>Travel Tickets &amp; Booking</h1>
-      <p>GiftCardZoneEU</p>
     </div>
 
     <ul class="travel-modes" aria-label="Travel categories">
@@ -530,6 +532,41 @@
   </header>
 
   <main class="wrap">
+    <section id="where-to-stay" aria-labelledby="stays-title">
+      <div class="section-head">
+        <h2 id="stays-title">Where to Stay in Europe, Asia and the US</h2>
+      </div>
+
+      <div class="tips route-cards">
+        <article>
+          <h3>Europe</h3>
+          <p>In Erding, choose between the Old Town for dinner on foot and the spa area for a day at Therme Erding. Explore more hotel areas in Germany and Belgium.</p>
+          <nav class="region-links" aria-label="European destinations">
+            <a href="/travel/germany/">Germany hotel guides</a>
+            <a href="/travel/belgium/">Belgium hotel guides</a>
+          </nav>
+        </article>
+
+        <article>
+          <h3>Asia</h3>
+          <p>Planning a day trip from Kyoto to Uji? Compare the walk from your Kyoto hotel to the JR or Keihan station you plan to use.</p>
+          <nav class="region-links" aria-label="Asian destinations">
+            <a href="/travel/japan/">Japan destination guide</a>
+            <a href="/partners/12go-japan/kyoto-to-uji/">Kyoto to Uji by train</a>
+          </nav>
+        </article>
+
+        <article>
+          <h3>United States</h3>
+          <p>Arriving in Philadelphia? Map the trip to your hotel from 30th Street Station if you take the train, or from the stop on your bus ticket.</p>
+          <nav class="region-links" aria-label="US destinations">
+            <a href="/travel/usa/">US destination guide</a>
+            <a href="/partners/12go-usa/baltimore-to-philadelphia/">Baltimore to Philadelphia</a>
+          </nav>
+        </article>
+      </div>
+    </section>
+
     <section id="featured" aria-labelledby="featured-title">
       <div class="section-head">
         <h2 id="featured-title">Featured Travel Guides</h2>
