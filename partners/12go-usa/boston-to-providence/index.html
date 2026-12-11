@@ -97,10 +97,21 @@
       gap: .6rem;
       text-decoration: none;
       font-weight: 750;
+      line-height: 1.2;
     }
 
     .brand img {
+      display: block;
+      flex-shrink: 0;
       border-radius: 50%;
+    }
+
+    .brand small {
+      display: block;
+      margin-top: .18rem;
+      color: #c8d6e5;
+      font-size: .75rem;
+      font-weight: 500;
     }
 
     .header-inner nav,
@@ -138,7 +149,7 @@
       font-size: .9rem;
     }
 
-    h1, h2, h3 {
+    h1, h2 {
       line-height: 1.18;
     }
 
@@ -332,7 +343,10 @@
     <div class="wrap header-inner">
       <a class="brand" href="/" aria-label="GiftCardZoneEU travel homepage">
         <img src="/assets/gz-logo-180.png" alt="" width="34" height="34">
-        <span>Travel Tickets &amp; Booking</span>
+        <span>
+          Travel Tickets &amp; Booking
+          <small>GiftCardZoneEU</small>
+        </span>
       </a>
 
       <nav aria-label="Main navigation">
