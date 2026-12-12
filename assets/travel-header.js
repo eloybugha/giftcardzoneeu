@@ -33,7 +33,6 @@
     <a href="/" aria-label="GiftCardZoneEU Travel Booking home">
       <span class="mark" aria-hidden="true">
         <img src="/assets/gz-logo.png" alt="" width="40" height="40">
-        GZ
       </span>
       <span class="copy">
         <strong>Travel Booking</strong>
