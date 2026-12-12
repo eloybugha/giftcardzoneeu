@@ -141,13 +141,14 @@
     @media(max-width:930px){.nav-links a:not(.nav-cta):not(.nav-alt){display:none}.grid{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}.routes,.info-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:repeat(2,1fr)}}
     @media(max-width:640px){.container{width:min(100% - 24px,1160px)}.topbar{font-size:.76rem}.nav-inner{min-height:64px}.brand span{font-size:.95rem}.nav-alt{display:none}.nav-cta{padding:10px 14px}.hero-intro{padding:35px 0}.section{padding:54px 0}.grid,.routes,.steps,.info-grid,.footer-grid{grid-template-columns:1fr}.cta-box{align-items:flex-start;flex-direction:column;padding:27px}.sticky-copy span{display:none}.sticky{padding-left:14px}.sticky .btn{padding:10px 14px;font-size:.88rem}}
   </style>
+  <script defer src="/assets/travel-header.js"></script>
 </head>
 <body>
   <div class="topbar">Independent Mexico flight guide • Guía independiente de vuelos desde México</div>
 
   <nav class="nav" aria-label="Main navigation">
     <div class="container nav-inner">
-      <a class="brand" href="/" aria-label="GiftCardZoneEU home"><img src="/assets/gz-logo-48.png" alt="GiftCardZoneEU logo" width="39" height="39"><span>GiftCardZoneEU</span></a>
+      <gz-travel-brand></gz-travel-brand>
       <div class="nav-links">
         <a href="/travel/">Travel</a>
         <a href="/partners/">Partners</a>

@@ -452,6 +452,7 @@
       html { scroll-behavior: auto; }
     }
   </style>
+  <script defer src="/assets/travel-header.js"></script>
 </head>
 
 <body>
@@ -462,11 +463,7 @@
 
   <header>
     <div class="container nav">
-      <a class="brand" href="/">
-        <img src="/assets/gz-logo-48.png"
-             alt="GiftCardZoneEU logo" width="42" height="42">
-        GiftCardZoneEU
-      </a>
+      <gz-travel-brand></gz-travel-brand>
 
       <nav class="navlinks" aria-label="Primary navigation">
         <a href="/travel/">Travel</a>

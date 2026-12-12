@@ -95,6 +95,7 @@ footer{padding:54px 0 110px;background:var(--navy);color:#c7d3e8}.footer-grid{di
 @media(max-width:900px){.nav-links a:not(.nav-cta){display:none}.quick-grid,.feature-grid{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}.city-grid,.info-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:620px){.topbar{font-size:.75rem}.nav-inner{min-height:62px}.brand span{display:none}.hero{min-height:640px}.hero::after{background:linear-gradient(180deg,rgba(3,17,40,.48),rgba(3,17,40,.93) 62%)}.hero-content{padding:150px 0 70px;align-self:end}.quick{margin-top:0}.quick-grid,.feature-grid,.city-grid,.info-grid,.steps,.footer-grid{grid-template-columns:1fr}.quick-grid{border-radius:0}.section{padding:64px 0}.callout{display:block;padding:29px}.callout .btn{margin-top:20px}.sticky-copy{display:none}.sticky{justify-content:center;width:auto}.sticky .btn{padding:12px 22px}}
 </style>
+  <script defer src="/assets/travel-header.js"></script>
 </head>
 
 <body>
@@ -102,10 +103,7 @@ footer{padding:54px 0 110px;background:var(--navy);color:#c7d3e8}.footer-grid{di
 
 <nav class="nav" aria-label="Primary navigation">
   <div class="container nav-inner">
-    <a class="brand" href="/">
-      <img src="/assets/gz-logo-48.png" width="38" height="38" alt="GiftCardZoneEU logo">
-      <span>GiftCardZoneEU</span>
-    </a>
+    <gz-travel-brand></gz-travel-brand>
     <div class="nav-links">
       <a href="/travel/">Travel</a>
       <a href="/travel/germany/">Germany</a>
