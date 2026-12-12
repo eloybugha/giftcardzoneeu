@@ -1549,19 +1549,56 @@
   </main>
 
   <footer>
+    <div class="wrap">
 
-    <div class="wrap row spread">
+      <strong>GiftCardZoneEU</strong>
 
-      <span>© 2026 GiftCardZoneEU</span>
+      <nav class="row"
+           aria-label="Footer navigation"
+           style="margin:1rem 0;">
 
-      <nav class="row" aria-label="Footer navigation">
-        <a href="/travel/">Travel guides</a>
-        <a href="/partners/12go-usa/">USA routes</a>
+        <a href="/">Home</a>
+
+        <a href="/travel/">Travel Guides</a>
+
+        <a href="/partners/12go-usa/">USA Routes</a>
+
         <a href="/partners/">Partners</a>
+
+        <a href="/about/">About</a>
+
+        <a href="/contact/">Contact</a>
+
+        <a href="/privacy-policy/">Privacy Policy</a>
+
+        <a href="/terms/">Terms of Service</a>
+
+        <a href="/affiliate-disclosure/">
+          Affiliate Disclosure
+        </a>
+
       </nav>
 
-    </div>
+      <p style="font-size:.88rem;color:#cbdbea;">
+        GiftCardZoneEU is an independent travel guide.
+        We may earn a commission through affiliate links
+        at no additional cost to you. Prices and schedules
+        may change. Always confirm details with the operator
+        before booking.
+      </p>
 
+      <p>
+        © <span id="year">2026</span>
+        GiftCardZoneEU · All rights reserved.
+      </p>
+
+      <p style="font-size:.85rem;color:#cbdbea;"
+         id="today" hidden>
+        Today in Boston ·
+        <time id="boston-date"></time>
+      </p>
+
+    </div>
   </footer>
 
   <aside class="sticky"
@@ -1578,6 +1615,37 @@
     </div>
 
   </aside>
+
+  <script>
+    (function () {
+      const now = new Date();
+      const timeZone = "America/New_York";
+
+      document.getElementById("year").textContent =
+        now.toLocaleDateString("en-US", {
+          timeZone,
+          year: "numeric"
+        });
+
+      const dateElement =
+        document.getElementById("boston-date");
+
+      dateElement.dateTime =
+        now.toLocaleDateString("sv-SE", {
+          timeZone
+        });
+
+      dateElement.textContent =
+        now.toLocaleDateString("en-US", {
+          timeZone,
+          year: "numeric",
+          month: "long",
+          day: "numeric"
+        });
+
+      document.getElementById("today").hidden = false;
+    })();
+  </script>
 
 </body>
 </html>
