@@ -162,6 +162,7 @@ footer p{max-width:430px;font-size:.9rem}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I compare flights and hotels in the UK with MyTrip?","acceptedAnswer":{"@type":"Answer","text":"Yes. MyTrip lets travelers search available flights and accommodation for destinations across the United Kingdom."}},{"@type":"Question","name":"Which UK destinations can I search?","acceptedAnswer":{"@type":"Answer","text":"Travelers can search destinations such as London, Edinburgh, Manchester, Birmingham, Glasgow, Liverpool, Belfast and other UK cities."}},{"@type":"Question","name":"Can I compare international and domestic UK flights?","acceptedAnswer":{"@type":"Answer","text":"Available routes may include international journeys to the UK and domestic connections between selected UK airports."}},{"@type":"Question","name":"What should I check before booking with MyTrip?","acceptedAnswer":{"@type":"Answer","text":"Check passenger names, travel dates, airport codes, baggage allowances, cancellation rules, payment terms and the final total before completing a reservation."}},{"@type":"Question","name":"Does GiftCardZoneEU process MyTrip bookings?","acceptedAnswer":{"@type":"Answer","text":"No. GiftCardZoneEU provides independent travel information and affiliate links. Reservations, payments and customer support are handled by MyTrip or the relevant provider."}}]}
 </script>
+  <script defer src="/assets/travel-header.js"></script>
 </head>
 
 <body>
@@ -169,10 +170,7 @@ footer p{max-width:430px;font-size:.9rem}
 
 <header class="nav">
 <div class="container nav-inner">
-<a class="brand" href="/" aria-label="GiftCardZoneEU home">
-<img src="/assets/gz-logo-48.png" width="40" height="40" alt="GiftCardZoneEU logo">
-<span>GiftCardZoneEU<small>MyTrip United Kingdom</small></span>
-</a>
+<gz-travel-brand></gz-travel-brand>
 <nav class="nav-links" aria-label="Main navigation">
 <a href="/travel/">Travel</a>
 <a href="/travel/uk/">United Kingdom</a>

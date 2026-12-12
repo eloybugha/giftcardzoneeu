@@ -33,11 +33,12 @@
     @media(max-width:900px){.nav-links a:not(.btn){display:none}.quick-grid,.cards,.steps{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}.footer-grid{grid-template-columns:repeat(2,1fr)}}
     @media(max-width:620px){.container{width:min(100% - 28px,1180px)}.nav{min-height:66px}.brand img{width:40px;height:40px}.brand{font-size:.96rem}.nav .btn{padding:10px 14px}.hero{min-height:610px;background-position:62% center}.hero-content{padding:70px 0 95px}.hero h1{font-size:2.75rem}.quick-grid,.cards,.steps{grid-template-columns:1fr}.quick{border-right:0;border-bottom:1px solid var(--line)}section{padding:66px 0}.cta-box{padding:34px 25px;display:block}.cta-box .btn{margin-top:24px}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}.sticky-cta small{display:none}.sticky-cta{padding-left:17px}.sticky-cta .btn{padding:11px 16px}.sticky-cta b{font-size:.9rem}}
   </style>
+  <script defer src="/assets/travel-header.js"></script>
 </head>
 <body>
   <header class="site-header">
     <div class="container nav">
-      <a class="brand" href="/"><img src="/assets/gz-logo.png" alt="GiftCardZoneEU logo" width="46" height="46">GiftCardZoneEU</a>
+      <gz-travel-brand></gz-travel-brand>
       <nav class="nav-links" aria-label="Main navigation"><a href="/travel/">Travel</a><a href="/travel/usa/">USA</a><a href="/partners/">Partners</a><a href="/partners/cheaptickets/">CheapTickets</a><a class="btn" href="https://www.tkqlhce.com/click-101586981-12843040" target="_blank" rel="nofollow sponsored noopener">Open CheapTickets</a></nav>
     </div>
   </header>
