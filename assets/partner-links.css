@@ -1,0 +1,28 @@
+/* Destination and booking links below the shared Travel Booking header. */
+.gz-partner-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: .25rem .75rem;
+  padding: .4rem 1rem;
+  background: #10294c;
+  font: 600 .95rem/1.35 system-ui, sans-serif;
+}
+.gz-partner-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 .45rem;
+  color: #fff;
+  text-decoration: none;
+  text-underline-offset: .2em;
+}
+.gz-partner-links a.gz-book {
+  padding: 0 .85rem;
+  border-radius: .65rem;
+  background: #ffe568;
+  color: #041532;
+}
+.gz-partner-links a:hover { text-decoration: underline; }
+.gz-partner-links a:focus-visible { outline: 2px solid white; outline-offset: 2px; }
