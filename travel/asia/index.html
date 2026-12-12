@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -10,6 +11,10 @@
   <meta property="og:title" content="Best Places to Visit in Asia | GiftCardZoneEU">
   <meta property="og:description" content="Find places to visit across Asia, then compare hotel areas, trains, buses and ferries for your trip.">
   <meta property="og:url" content="https://giftcardzoneeu.com/travel/asia/">
+  <meta property="og:image" content="https://giftcardzoneeu.com/travel/asia/assets/asia-travel-hero.webp">
+  <meta property="og:image:width" content="1440">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="Illustration of a traveler on a Kyoto street with cherry blossoms and a pagoda at sunrise.">
   <style>
     :root {
       color-scheme: light;
@@ -40,6 +45,7 @@
     h3 { font-size: 1.2rem; }
     p { margin: .65rem 0 0; }
     .hero p { color: #e1f1ec; max-width: 39rem; font-size: 1.13rem; }
+    .hero-image { display: block; width: 100%; height: auto; margin-top: 1.6rem; border-radius: .75rem; }
     .actions { margin-top: 1.4rem; }
     .button { display: inline-block; border-radius: .65rem; padding: .63rem .95rem; font-weight: 750; text-decoration: none; }
     .primary { color: var(--ink); background: var(--gold); }
@@ -72,7 +78,11 @@
   </header>
 
   <main class="wrap">
-    <nav class="crumb" aria-label="Breadcrumb"><a href="/travel/">Travel</a> <span aria-hidden="true">/</span> <span aria-current="page">Asia</span></nav>
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a href="/travel/">Travel</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">Asia</span>
+    </nav>
 
     <header class="hero">
       <h1>Best Places to Visit in Asia</h1>
@@ -81,6 +91,9 @@
         <a class="button primary" href="#destinations">Browse destinations</a>
         <a class="button secondary" href="/partners/12go/">Compare transport with 12Go</a>
       </div>
+      <img class="hero-image" src="assets/asia-travel-hero.webp"
+           width="1440" height="600" fetchpriority="high"
+           alt="Illustration of a traveler on a Kyoto street with cherry blossoms and a pagoda at sunrise.">
     </header>
 
     <section id="destinations" aria-labelledby="destinations-title">
@@ -89,38 +102,48 @@
         <article class="card">
           <h3>Japan</h3>
           <p>Choose Kyoto for temples and historic streets, Osaka for food, or Tokyo for a city break. Compare hotel areas near your main stops.</p>
-          <div class="card-links"><a href="/travel/japan/">Japan hotel guide</a><a href="/partners/12go-japan/">Japan transport guide</a></div>
+          <div class="card-links">
+            <a href="/travel/japan/">Japan hotel guide</a>
+            <a href="/partners/12go-japan/">Japan transport guide</a>
+          </div>
         </article>
+
         <article class="card">
           <h3>Thailand</h3>
           <p>Start in Bangkok for markets and street food, head to Chiang Mai for temples, or choose Koh Tao for an island stay. Check ferry connections before booking.</p>
           <div class="card-links"><a href="/partners/12go-thailand/">Thailand transport guide</a></div>
         </article>
+
         <article class="card">
           <h3>Vietnam</h3>
           <p>Start in Hanoi for the Old Quarter and street food, or choose Da Nang for a beach stay with time to visit Hoi An. Compare intercity buses and trains.</p>
           <div class="card-links"><a href="/partners/12go-vietnam/">Vietnam transport guide</a></div>
         </article>
+
         <article class="card">
           <h3>Malaysia</h3>
           <p>Choose Kuala Lumpur for a city break, George Town for food and heritage streets, or Langkawi for beaches. Check your ferry pier where applicable.</p>
           <div class="card-links"><a href="/partners/12go-malaysia/">Malaysia transport guide</a></div>
         </article>
+
         <article class="card">
           <h3>Singapore</h3>
           <p>Choose Singapore for a short city break with hawker centres, waterfront walks and gardens. Check pickup points if you plan to continue overland.</p>
           <div class="card-links"><a href="/partners/12go-singapore/">Singapore transport guide</a></div>
         </article>
+
         <article class="card">
           <h3>Indonesia</h3>
           <p>Choose Yogyakarta for Javanese culture and nearby temples, or Bali for beaches and inland stays around Ubud. Compare ferry options for island connections.</p>
           <div class="card-links"><a href="/partners/12go-indonesia/">Indonesia transport guide</a></div>
         </article>
+
         <article class="card">
           <h3>South Korea</h3>
           <p>Choose Seoul for palaces, shopping and city neighbourhoods, or Busan for beaches and seafood. Compare train and bus options between cities.</p>
           <div class="card-links"><a href="/partners/12go-south-korea/">South Korea transport guide</a></div>
         </article>
+
         <article class="card">
           <h3>Hong Kong</h3>
           <p>Choose Hong Kong for harbour views, food markets and island day trips. Check train stations and ferry terminals when planning your route.</p>
@@ -169,6 +192,7 @@
       <p class="note">© <time id="copyright-year">2026</time> GiftCardZoneEU</p>
     </div>
   </footer>
+
   <script>
     document.getElementById('copyright-year').textContent = new Date().getFullYear();
   </script>
