@@ -284,6 +284,19 @@
     }
     .button.hotel-link { background: #123961; color: #fff; text-align: center; }
     .button.hotel-link:hover, .button.hotel-link:focus-visible { background: #20558c; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes bookingPulse {
+        0%, 100% { box-shadow: 0 0 0 0 transparent; }
+        50% { box-shadow: 0 0 0 4px var(--pulse-color, rgba(255, 151, 42, .55)); }
+      }
+      a[rel~="sponsored"]:not(:hover):not(:focus):not(:active) {
+        animation: bookingPulse 2.2s ease-in-out infinite;
+      }
+      .hotel-link, a[rel~="sponsored"]:not(.button) {
+        --pulse-color: rgba(32, 113, 197, .35);
+      }
+    }
   </style>
   <script defer src="/assets/travel-header.js"></script>
 </head>
