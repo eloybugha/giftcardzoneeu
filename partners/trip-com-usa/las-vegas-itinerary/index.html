@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en-US"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Las Vegas Itinerary – 3, 4 &amp; 5 Days | Trip Builder</title>
+<meta name="description" content="Build a Las Vegas itinerary for 3, 4 or 5 days from Los Angeles. Compare sample flights, bags, airport rides, hotels and a Grand Canyon South Rim tour.">
+<link rel="canonical" href="https://giftcardzoneeu.com/partners/trip-com-usa/las-vegas-itinerary/">
+<link rel="icon" href="/assets/gz-favicon.png">
+<script defer src="/assets/travel-header.js"></script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:#092341;font:16px/1.5 Arial,sans-serif;padding-bottom:110px}
+main,.bar{max-width:1000px;margin:auto;padding:14px}header{position:relative;background:#081e38;color:white;isolation:isolate;padding:42px 5%;border-radius:18px;overflow:hidden}
+header img,header:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+header:after{content:"";background:linear-gradient(90deg,#061a35ed,#061a3570);z-index:-1}
+header div{max-width:540px;font-size:1.15rem}b.tag{color:#ffb249;font-size:.79rem;letter-spacing:2px;text-transform:uppercase}
+h1,h2,h3{line-height:1.14;letter-spacing:-.03em;margin:8px 0}h1{font-size:clamp(2rem,5vw,3rem)}h2{font-size:1.42rem}
+section{padding:clamp(13px,2vw,24px);background:white;border:1px solid #dbe4ed;border-radius:16px;margin:0 0 16px}
+p,small,span{color:#425d78}p{margin:8px 0 16px}a{color:#12588d}button,select,.btn{font:inherit;font-weight:bold;border:1px solid #cbd9e6;background:white;color:#08243e;border-radius:9px;padding:10px;cursor:pointer;text-decoration:none}
+.btn{display:inline-block;background:#ff992e;border:none;text-align:center}button:hover,.btn:hover{box-shadow:inset 0 0 0 2px #146ba5}
+.row,.choice,.bar,.line{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.row button{flex:1}button[aria-pressed=true]{background:#103c62;color:white}
+.choice{border:1px solid #dce5ef;border-radius:10px;margin:10px 0;padding:12px 9px;cursor:pointer;flex-wrap:nowrap}
+.choice:has(:checked){background:#f1f7ff;border-color:#4089c8}input{accent-color:#105c98;margin:0}
+.choice span{flex:1;font-size:.92em}.choice strong,small{display:block}.choice strong{color:#092341;font-size:1.1em}
+.choice b{text-align:right}summary{cursor:pointer;font-weight:bold;margin:10px 0}
+.note{background:#e4f6ed;color:#006449;padding:13px;border-radius:9px;margin:14px 0}
+aside{background:#081e38;color:white;position:fixed;bottom:0;left:0;right:0;z-index:99;padding-bottom:env(safe-area-inset-bottom)}
+aside small{color:white}.bar{padding:10px 14px}.bar b{font-size:1.32rem}
+#review{scroll-margin:90px}ol{list-style:none;padding-left:17px;border-left:2px solid #dee7ef}
+li{position:relative;color:#425d78;margin:12px 0}li b{display:block;color:#006551}li:before{content:"";position:absolute;left:-23px;top:7px;background:#ff942c;border-radius:100%;width:10px;height:10px}
+.line{padding:6px 0}.total{border-top:1px solid #dde6ee;margin-top:8px;font-weight:bold}.total b{font-size:1.6rem}
+#links a{display:block;margin:9px 0;padding:9px;background:#edf5ff;border-radius:8px;font-weight:bold}
+@media(min-width:820px){.grid{display:grid;grid-template-columns:1.18fr 1fr;gap:18px}}
+@media(max-width:600px){main{padding:12px}header{margin:-12px -12px 0;border-radius:0;padding:30px 16px}select,button{font-size:.9rem}.choice{font-size:.94rem}}
+</style></head>
+<body><gz-travel-header><a href="/">GiftCardZoneEU</a> · <a href="/travel/">Travel</a> · <a href="/partners/">Partners</a></gz-travel-header>
+<main><header><img src="/assets/partners/trip-usa/grand-canyon-south-rim.webp" alt="Grand Canyon South Rim cliffs" fetchpriority="high" width="1200" height="600">
+<div><b class="tag">From Los Angeles &nbsp; / &nbsp; Trip builder</b>
+<h1>Las Vegas Itinerary</h1>Choose 3, 4 or 5 days on the Strip with a Grand Canyon South Rim day trip.</div></header>
+<p>Sample prices and local times in USD for one adult. These are planning examples, not live offers or reservations.</p>
+<noscript>Enable JavaScript to customize the budget. The day plans and tour guide below are available without it.</noscript>
+<div class="grid"><div>
+<section><div class="row"><h2>Choose your flights</h2><select id="bags" aria-label="Baggage"><option value="0">Carry-on only</option><option value="1">1 checked bag</option></select></div>
+<p>Los Angeles (LAX) to Las Vegas (LAS) · Round trip</p>
+<div class="row"><button id="low">Lowest cost</button><button id="value">Best value</button></div>
+<div id="flight" role="group" aria-label="Flights"></div>
+<div class="note" id="advice"></div>
+<details open><summary>How much time do I have to connect?</summary><p id="connection"></p></details>
+</section>
+<section><h2>Airport to hotel and back</h2><p>Round-trip transfers · 12Go sample options</p><div id="ride" role="group" aria-label="Airport rides"></div></section>
+<section><div class="row"><h2 id="nights">Las Vegas stay</h2><select id="days" aria-label="Trip length"><option value="3">3 days</option><option value="4">4 days</option><option value="5">5 days</option></select></div>
+<p>One room, including estimated taxes and resort fees.</p><div id="hotel" role="group" aria-label="Hotel"></div></section>
+<section><h2>Grand Canyon South Rim</h2><p>Day 2 · Trip.com tour examples</p><div id="tour" role="group" aria-label="Tour"></div>
+<a href="/partners/trip-com-usa/grand-canyon-tours-from-las-vegas/">Compare West Rim and South Rim tours</a></section>
+</div><div>
+<section id="review" tabindex="-1"><h2>Your trip</h2><ol id="timeline"></ol>
+<div id="costs"></div><div class="line total">Estimated total <b id="total" aria-live="polite"></b></div>
+<p>Per person · Meals outside the tour, extra activities and personal spending are additional.</p>
+<div class="note" id="saving"></div>
+<h3>Check your choices</h3><p>GiftCardZoneEU may earn a commission on qualifying bookings at no extra cost to you. Links open partner sites. Enter your dates and choices again to check availability and final prices.</p>
+<div id="links"></div><a href="/affiliate-disclosure/">Affiliate disclosure</a></section>
+<section><h2>Before you book</h2>
+<details open><summary>Does a package cost less?</summary><p id="bundle"></p>
+<a href="https://www.tkqlhce.com/click-101586981-12843040" target="_blank" rel="sponsored nofollow noopener noreferrer">Compare CheapTickets packages</a></details>
+<details open><summary>What should I check with each partner?</summary><p>Match dates, airport codes, luggage, pickup address, park entry fees and cancellation terms. Confirm the price before paying. Separate reservations can have different change policies.</p></details>
+<details><summary>Where does Expedia fit?</summary><p>If booking from Germany, Austria or Switzerland, compare the same room and flights on <a href="https://www.dpbolvw.net/click-101586981-13853200" target="_blank" rel="sponsored nofollow noopener noreferrer">Expedia</a>.</p></details></section>
+</div></div>
+<section><h2>How many days do you need in Las Vegas?</h2>
+<h3>Las Vegas itinerary for 3 days</h3><p>Use arrival day for the central Strip. Leave bags at the hotel if available, walk through the Bellagio Conservatory and watch the fountains before an early night. Reserve day two for the canyon. On day three, have brunch near your hotel before the airport ride.</p>
+<h3>Las Vegas itinerary for 4 days</h3><p>Keep day three flexible after the long bus ride. Start late, explore the Arts District, then head downtown for Fremont Street. Fly home on day four.</p>
+<h3>Las Vegas itinerary for 5 days</h3><p>Add a separate day on the south Strip. Start at the Welcome to Fabulous Las Vegas sign, visit Mandalay Bay and finish with an evening show. Leave the final morning free for checkout.</p>
+<h3>Why keep the canyon on a full day?</h3>
+<p>As a real-world comparison, <a href="https://www.canyontours.com/grand-canyon-south-rim-bus-tour/">Canyon Tours</a> listed a roughly 14-hour South Rim trip from $100 plus a $30 fuel surcharge when checked December 18, 2026. Other fees may apply. Check your eligibility for park fees and confirm the exact pickup on your voucher. Avoid a show or flight that evening.</p>
+<p>At LAS Terminal 1, check the <a href="https://www.harryreidairport.com/busses-shuttles/additional-shuttles">airport shuttle instructions</a> for exits 7–13 west of baggage claim. Follow your operator’s directions for the return.</p></section>
+<footer><a href="/partners/trip-com-usa/">USA travel</a> · <a href="/travel/">Travel</a> · <a href="/partners/">Partners</a> · <a href="/privacy-policy/">Privacy</a> · <a href="/terms/">Terms</a><p>© 2026 GiftCardZoneEU</p></footer></main>
+<aside><div class="bar"><div><small>Sample total · USD</small><b id="sticky"></b></div><a class="btn" href="#review">Review my trip</a></div></aside>
+<script>
+const el=id=>document.getElementById(id), put=(id,v)=>el(id).textContent=v;
+const partners=['Cheapvuelos','MyTrip','Trip.com','12Go','CheapTickets'];
+const urls=['jdoqocy.com/click-101586981-17322063','tkqlhce.com/click-101586981-15915048','jdoqocy.com/click-101586981-13761944','tkqlhce.com/click-101586981-17115150','tkqlhce.com/click-101586981-12843040'];
+let picks={flight:1,ride:0,hotel:0,tour:0};
+function choices(id,rows,unit){
+ el(id).innerHTML=rows.map(([name,desc,price],i)=>'<label class="choice"><input type="radio" name="'+id+'" value="'+i+'" '+(picks[id]===i?'checked':'')+'><span><strong>'+name+'</strong>'+desc+'</span><b>$'+price+'<small>'+unit+'</small></b></label>').join('');
+ return rows[picks[id]][2];
+}
+function render(){
+ const n=+el('days').value-1,bag=+el('bags').value,{flight:f,ride:r,hotel:h,tour:t}=picks;
+ const fares=[89+70*bag,129+60*bag,155],cheap=bag?2:0,best=bag?2:1;
+ put('nights',n+' nights in Las Vegas');
+ el('low').setAttribute('aria-pressed',f===cheap);
+ el('value').setAttribute('aria-pressed',f===best);
+ const flight=choices('flight',[
+ [partners[0],'8:00 am – 12:45 pm<br>1 stop in Phoenix · 55 min layover',fares[0]],
+ [partners[1],'9:00 am – 10:15 am<br>Nonstop · 1 hr 15 min',fares[1]],
+ [partners[2],'1:00 pm – 2:20 pm<br>Nonstop · Checked bag included',155]],'return');
+ put('advice',bag?'Sample round-trip bag fees are $70 on Cheapvuelos, $60 on MyTrip and $0 on Trip.com. Trip.com is now the lowest nonstop fare.':f===1?'For $40 above the lowest fare, you skip the Phoenix connection and save 3 hr 30 min.':f===0?'The lowest fare includes a connection. MyTrip gets you to Las Vegas 2 hr 30 min earlier.':'This nonstop includes a checked bag. With carry-on only, MyTrip saves $26.');
+ put('connection',f?'Both flights are nonstop. The tour starts the next morning.':'The outbound connection is 55 minutes in Phoenix. Check whether both flights are on one ticket and bags transfer through. The return is nonstop.');
+ const ride=choices('ride',[['Shared shuttle','12Go · 45 min each way<br>Includes hotel drop-off',32],['Private ride','12Go · 25 min each way<br>Direct to your hotel',88]],'return');
+ const hotel=choices('hotel',[['Strip hotel','Trip.com · $79 per night<br>15 min walk to tour pickup',79*n],['Pickup hotel','CheapTickets · $99 per night<br>Tour pickup in the lobby',99*n]],n+' nights');
+ const tour=choices('tour',[['Coach tour','Trip.com · 6:00 am – 8:00 pm<br>Standard park entry included · Bring lunch',99],['Small group','Trip.com · 6:00 am – 7:00 pm<br>Standard park entry and lunch included',149]],'adult');
+ const days=[['Arrive in Vegas','Land at '+['12:45 pm','10:15 am','2:20 pm'][f]+'. '+(r?'Private ride':'Shared shuttle')+' to the hotel. Ask about luggage storage before check-in.'],
+ ['South Rim',(h?'Meet in the lobby at 5:45 am.':'Leave at 5:30 am for the pickup point.')+' Tour departs at 6:00 am. Back by '+(t?'7':'8')+':00 pm.']];
+ if(n>=3)days.push(['Downtown','Take a slow morning, then visit the Arts District and Fremont Street.']);
+ if(n===4)days.push(['South Strip','Visit the Las Vegas sign and Mandalay Bay before an evening show.']);
+ days.push(['Fly home','Hotel pickup at '+(r?'2:15':'1:55')+' pm. Arrive at LAS at 2:40 pm for the 5:00 pm nonstop to LAX. Land at 6:20 pm.']);
+ el('timeline').innerHTML=days.map(([title,desc],i)=>'<li><b>Day '+(i+1)+' · '+title+'</b>'+desc+'</li>').join('');
+ const total=flight+ride+hotel+tour,min=fares[cheap]+32+79*n+99;
+ put('total','$'+total);put('sticky','$'+total);
+ put('saving','Lowest sample trip with the same bags costs $'+min+'. '+(min===total?'You selected the lowest combination.':'Your choices add $'+(total-min)+'.'));
+ put('bundle','Your flight and hotel together cost $'+(flight+hotel)+'. A bundle saves money only below that amount with the same bags, room and fees. Replace both items with the bundle price to avoid counting them twice.');
+ const ids=[f,3,h?4:2,2],labels=['Flights','Transfers','Hotel','Tour'];
+ el('costs').innerHTML=[flight,ride,hotel,tour].map((v,i)=>'<div class="line">'+labels[i]+'<b>$'+v+'</b></div>').join('');
+ el('links').innerHTML=ids.map((id,i)=>'<a target="_blank" rel="sponsored nofollow noopener noreferrer" href="https://www.'+urls[id]+'">'+labels[i]+' · Check '+partners[id]+' ↗</a>').join('');
+}
+document.addEventListener('change',({target:x})=>{
+ if(x.type==='radio')picks[x.name]=+x.value;
+ render();
+ if(x.type==='radio')document.querySelector('input[name="'+x.name+'"]:checked').focus({preventScroll:true});
+});
+el('low').onclick=()=>{picks.flight=+el('bags').value?2:0;render()};
+el('value').onclick=()=>{picks.flight=+el('bags').value?2:1;render()};
+render();
+</script></body></html>
